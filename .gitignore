@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Datos de prueba (se regeneran con modulo3_biosenales/generar_datos_prueba.py)
+modulo3_biosenales/datos_m3/
+
+# Salidas de PsychoPy
+*.psydat
+*.log
+integracion/resultados/
+
+# Sistema
+.DS_Store
+Thumbs.db
+~$*
